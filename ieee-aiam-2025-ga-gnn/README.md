@@ -4,7 +4,11 @@
 
 # Quantum-Inspired Hybrid Genetic Algorithm & Graph Neural Network Ensemble
 
+### IEEE AUTEEE 2025 / AIAM 2025
+
 ### Multimodal Classification · Research · Source Code · Experiments
+
+Accepted at AIAM 2025 (Paper ID: AIAM-6203); published in the IEEE AUTEEE 2025 proceedings.
 
 **Aaryan Samanta** · Legend College Preparatory · Cupertino, California
 
@@ -139,7 +143,9 @@ ieee-aiam-2025-ga-gnn/
 
 ## Publication & citation
 
-**Aaryan Samanta.** *Quantum-Inspired Hybrid Genetic Algorithm and Graph Neural Network Ensemble for Multimodal Classification.* IEEE conference paper (2025).
+**Aaryan Samanta.** *Quantum-Inspired Hybrid Genetic Algorithm and Graph Neural Network Ensemble for Multimodal Classification.* Published in the proceedings of the 2025 IEEE 8th International Conference on Automation, Electronics and Electrical Engineering (AUTEEE), pp. 808–814.
+
+**Conference acceptance:** AIAM 2025 (Paper ID: AIAM-6203). **Publication venue:** IEEE AUTEEE 2025.
 
 **DOI:** [10.1109/AUTEEE67053.2025.11322272](https://doi.org/10.1109/AUTEEE67053.2025.11322272)
 
