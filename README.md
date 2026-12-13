@@ -1,24 +1,14 @@
 # Computational Imagination
 
-**Aaryan Samanta · Computational Research Portfolio**
+**Aaryan Samanta · Research Portfolio**
 
-Exploring mathematics, artificial intelligence and scientific modeling through research, interactive prototypes and educational technology.
+Exploring the intersection of mathematics, artificial intelligence and scientific discovery.
 
-[Personal research homepage](https://aaryansamanta.github.io/) · [GitHub profile](https://github.com/aaryansamanta)
-
-14 projects · 4 Kaggle medals (3 silver, 1 bronze) · 5 code repositories
+[Research Homepage](https://aaryansamanta.github.io/) · [GitHub Profile](https://github.com/aaryansamanta)
 
 ---
 
-## Research portfolio
-
-[Explore Biohub Cell Tracking](https://aaryansamanta.github.io/biohub-cell-tracking/) · [Explore InfernoTactics](https://aaryansamanta.github.io/ucla-cosmos-c1) · [Explore CogArc](https://cogarc.ai/)
-
-Demonstrations may be methods explainers rather than deployed inference systems.
-
----
-
-## A · Featured Research & Creative Work
+## A · Featured Research
 
 <table>
 <tr><td width="300" valign="top"><img src="portfolio-images/biohub.webp" width="280" alt="Illustrative visual for A.1 · Biohub Cell Tracking"></td><td valign="top"><h3>A.1 · Biohub Cell Tracking</h3><p><em>Kaggle Silver · #28 / 3,947 · 2026</em></p><p>Geometric fusion &amp; multi-object cell tracking.</p><p><a href="https://aaryansamanta.github.io/biohub-cell-tracking/">Explore project</a> · <a href="https://github.com/aaryansamanta/usaco-kaggle/tree/main/kaggle/biohub-cell-tracking">Source code</a></p></td></tr>
