@@ -14,7 +14,7 @@ Papers marked 📎 are included in this repository for convenience (see the note
 
 | # | Reference | Notes |
 |---|-----------|-------|
-| 2 📎 | Constantinou CE, Hvistendahl G, Ryhammer A, Nagel LL, Djurhuus JC. **Determining the displacement of the pelvic floor and pelvic organs during voluntary contractions using magnetic resonance imaging in younger and older women.** *BJU Int.* 2002;90:408–414. DOI: [10.1046/j.1464-410X.2002.02907.x](https://doi.org/10.1046/j.1464-4096.2002.02907.x) | [Local copy](../01-phase-1-topic-and-data/reading/BJU%20International%20-%202002%20-%20Constantinou%20-%20Determining%20the%20displacement%20of%20the%20pelvic%20floor%20and%20pelvic%20organs%20during.pdf). Measures pelvic floor / organ displacement during voluntary contraction with MRI and 3D reconstruction, comparing younger and older women. Closely related background on quantifying displacement. |
+| 2 📎 | Constantinou CE, Hvistendahl G, Ryhammer A, Nagel LL, Djurhuus JC. **Determining the displacement of the pelvic floor and pelvic organs during voluntary contractions using magnetic resonance imaging in younger and older women.** *BJU Int.* 2002;90:408–414. DOI: [10.1046/j.1464-410X.2002.02907.x](https://doi.org/10.1046/j.1464-410X.2002.02907.x) | [Local copy](../01-phase-1-topic-and-data/reading/BJU%20International%20-%202002%20-%20Constantinou%20-%20Determining%20the%20displacement%20of%20the%20pelvic%20floor%20and%20pelvic%20organs%20during.pdf). Measures pelvic floor / organ displacement during voluntary contraction with MRI and 3D reconstruction, comparing younger and older women. Closely related background on quantifying displacement. |
 
 ## 🎨 Background reading on scientific diagrams (collected in the Phase 1 folder)
 
